@@ -1,0 +1,5 @@
+query_number,no_index_time,with_index_time,partitioned_time,index_improvement_percent,partition_improvement_percent
+1,1214.070,-376.666,336.112,131.03,72.32
+2,386.198,4092.692,545.318,-959.74,-41.20
+3,981.894,1053.454,1078.954,-7.29,-9.88
+4,3318.520,4662.598,3404.652,-40.50,-2.60

@@ -1,0 +1,13 @@
+id,test_name,table_type,query_number,execution_time_ms,rows_returned,test_timestamp,notes
+1,Initial Test,No Index,1,1214.07,28174,18-01-2026 21:43,NULL
+2,Initial Test,No Index,2,386.198,75,18-01-2026 21:43,NULL
+3,Initial Test,No Index,3,981.894,46582,18-01-2026 21:43,NULL
+4,Initial Test,No Index,4,3318.52,11754,18-01-2026 21:43,NULL
+5,Index Test,With Index,1,-376.666,28174,18-01-2026 21:46,NULL
+6,Index Test,With Index,2,4092.692,75,18-01-2026 21:46,NULL
+7,Index Test,With Index,3,1053.454,46582,18-01-2026 21:46,NULL
+8,Index Test,With Index,4,4662.598,11754,18-01-2026 21:46,NULL
+9,Partition Test,Partitioned,1,336.112,28174,18-01-2026 22:05,NULL
+10,Partition Test,Partitioned,2,545.318,75,18-01-2026 22:05,NULL
+11,Partition Test,Partitioned,3,1078.954,46582,18-01-2026 22:05,NULL
+12,Partition Test,Partitioned,4,3404.652,11754,18-01-2026 22:05,NULL

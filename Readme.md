@@ -1,0 +1,3 @@
+This repository documents an empirical study on SQL performance optimization conducted on a large-scale transactional dataset using MySQL. The project investigates how indexing and table partitioning influence query execution behavior under realistic analytical workloads. Rather than relying on theoretical assumptions, performance improvements were evaluated through systematic benchmarking and execution plan analysis.
+
+The study demonstrates that while indexing and partitioning can significantly reduce query latency for certain access patterns, they may also introduce non-trivial overhead when applied indiscriminately. The results reinforce the principle that database optimization must be query-driven, data-aware, and empirically validated.
